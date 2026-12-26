@@ -28,3 +28,5 @@ migrate_working_dir/
 .dart_tool/
 .packages
 build/
+/ios/Flutter/ephemeral/flutter_native_integration.env
+/macos/Flutter/ephemeral/flutter_native_integration.env
